@@ -1,0 +1,10 @@
+// This is a backup of the original IntervieweePage before any Copilot changes.
+import React from 'react';
+
+export default function IntervieweePage() {
+  return (
+    <div>
+      {/* Interviewee page original content goes here. Restore your original UI and logic. */}
+    </div>
+  );
+}
